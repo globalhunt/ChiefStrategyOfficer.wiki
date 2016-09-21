@@ -1,0 +1,19 @@
+![](https://t3.ftcdn.net/jpg/01/18/67/26/240_F_118672683_W3YHirynqJOJtnvyesiFaNVh2GKkeer0.jpg)
+
+A Chief Strategy Officer (CSO), sometimes referred to as chief strategist is the executive who assists the Chief Executive Officer towards development, communication, execution and sustenance of strategic initiatives. While the importance of CSO has been known for some time now, there has been a shift towards responsibilities of this position. There are wide ranges of business activities are now performed by a CSO.
+
+* A CSO facilitates the business planning cycle within various processes and business units. The supportive responsibilities include designing of the framework for performance evaluation and keeping track of the performances through balanced scoreboard.
+* Leading the review and formulation processes for business strategies and core values of the organization and aid towards optimization of portfolio, scenario planning and such like.
+* Providing support towards improvement of productivity and performance, optimizing costs and facilitating business expansion and most importantly post-merger integration.
+* A CSO takes initiatives towards corporate branding and sustainability ensuring quality, innovation and employee engagement and retention. Customer eccentricity and loyalty is also looked after during the course.
+* He identifies new opportunities and business development arenas and facilitates new ventures through pilot initiatives.
+* He is the source of thought leadership through analytical reports and consumer insights along with business intelligence, competitive bench marking and trend forecasting.
+
+Therefore it is obvious that the role of CSO has many elements attached to it. Hence, there are four main archetypes of them.
+
+* The internal consultant works solely on the strategy formulation phase along with the dedicated team. However, the ownership and execution of the strategy is carried out by respective business units. The role is similar to that of traditional management consultants or external consultants. They take up the best possible rational approach towards formulation of strategy and usually have a professional background in consulting.
+* The second category consists of specialist. The unique aspect of such CSO is that they are selected for advanced specialized skill set which is usually not present within an organization. One of the areas where specialists are found is merger and acquisition. They are also associated with understanding the government policies and regulation which impact businesses in highly regulated industries. Their professional background is related to investment banking, government regulations department, policy makers and such like.
+* The third type is the Coach. They are the moderators between strategy formulation and business segments. They are associated with the providing of insight and information crucial for development of strategies. They act as advisors to CEO. The final approval of the business strategy is done by the management board. The candidates chosen for this role are usually the people at senior position within organization who have worked for quite some years and are experienced with the internal processes.
+* Change Agent is the CSO who is associated with the execution of the strategy. They are the facilitators of business strategy and work towards implementation by bringing all the elements such as business units and employees in harmony. Since they work closely with the business units within organization, they are mostly hired from within and have considerable experience working under the same corporate culture.
+
+Henceforth, hiring a CSO with a particular responsibility is crucial for every business. [Placement agencies](http://www.globalhunt.in/current-openings.html) can be very effective in this regard for perfect analysis and selection of such candidates who can drive the company towards achieving business goals.
